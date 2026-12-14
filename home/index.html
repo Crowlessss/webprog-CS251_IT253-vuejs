@@ -3,7 +3,7 @@
 <head>
     <title>My first Vue page</title>
 </head>
-  
+<link rel="stylesheet" href="css/style.css">
 <body>
     <h1>Vue Example</h1>
     <p>The message is taken from "data" inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
@@ -13,17 +13,6 @@
     </div>
   
     <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-
-    <script>
-        const app = Vue.createApp({
-            data() {
-                return {
-                    message: "Hello World!"
-                }
-            }
-        })
-
-        app.mount('#app')
-    </script>
+    <script src="js/vue.js"></script>
 </body>
 </html>
