@@ -12,7 +12,15 @@
     <div id="app">
         {{ message }}
     </div>
-
+    <div id="app2">
+        <div>
+            <figure v-for="x in manyFoods">
+                <img v-bind:src="x.url">
+                <figcaption>{{ x.name }}</figcaption>
+            </figure>
+        </div>
+    </div>
+    
     <header>
         <h2>Dave's Intro</h2>
     
@@ -119,5 +127,6 @@
 
     <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
     <script src="js/vue.js"></script>
+    <script src="js/food.js"></script>
 </body>
 </html>
